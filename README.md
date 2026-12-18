@@ -202,6 +202,7 @@ Papers
 - [Knowledge Fusion of Large Language Models](https://arxiv.org/abs/2401.10491), Fanqi Wan, Xinting Huang, Deng Cai, Xiaojun Quan, Wei Bi, Shuming Shi, ICLR 2024
 - [M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation](https://arxiv.org/abs/2402.03216), Jianlv Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian, Zheng Liu, Findings of ACL 2024
 - [DistiLLM: Towards Streamlined Distillation for Large Language Models](https://arxiv.org/abs/2402.03898), Jongwoo Ko, Sungnyun Kim, Tianyi Chen, Se-Young Yun, ICML 2024
+- [Mentor-KD: Making Small Language Models Better Multi-step Reasoners](https://aclanthology.org/2024.emnlp-main.977/), Hojae Lee, Junho Kim, SangKeun Lee, EMNLP 2024
 - [BitDistiller: Unleashing the Potential of Sub-4-Bit LLMs via Self-Distillation](https://arxiv.org/abs/2402.10631), Dayou Du, Yijia Zhang, Shijie Cao, Jiaqi Guo, Ting Cao, Xiaowen Chu, Ningyi Xu, ACL 2024
 - [Knowledge Distillation Based on Transformed Teacher Matching](https://arxiv.org/abs/2402.11148), Kaixiang Zheng, En-Hui Yang, ICLR 2024
 - [Revisiting Knowledge Distillation for Autoregressive Language Models](https://arxiv.org/abs/2402.11890), Qihuang Zhong, Liang Ding, Li Shen, Juhua Liu, Bo Du, Dacheng Tao, ACL 2024
