@@ -46,6 +46,9 @@ PyTorch
 - [EchoDFKD](https://github.com/GregoirePetit/EchoDFKD)
 - [Autoregressive Distillation of Diffusion Transformers (ARD)](https://github.com/alsdudrla10/ARD)
 - [Simple Unsupervised Knowledge Distillation With Space Similarity](https://github.com/paganpasta/coss-pytorch)
+- [MiniLLM: Knowledge Distillation of Large Language Models](https://github.com/GeneZC/MiniLLM)
+- [DistiLLM: Towards Streamlined Distillation for Large Language Models](https://github.com/SqueezeAILab/DistiLLM)
+- [DeiT: Training data-efficient image transformers & distillation through attention](https://github.com/facebookresearch/deit)
 
 Lua
 ---
