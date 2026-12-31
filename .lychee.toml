@@ -1,11 +1,11 @@
 cache = true
 max_cache_age = "7d"
 
-exclude = [
-  "^https://arxiv\\.org/abs/2603\\.",
-  "^http://web\\.mit\\.edu/lilehman/"
-]
-
 exclude_path = [
   ".git"
 ]
+
+# Most of the bibliography is served by a single host.
+[hosts."arxiv.org"]
+concurrency = 2
+request_interval = "250ms"

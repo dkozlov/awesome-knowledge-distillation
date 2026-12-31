@@ -73,6 +73,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
+            --config .lychee.toml
             --no-progress
             --max-concurrency 8
             --timeout 30
