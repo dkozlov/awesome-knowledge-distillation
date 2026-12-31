@@ -1,14 +1,31 @@
 Awesome Knowledge Distillation
 ================================
 
+![Papers in this collection by publication year, including historical precursors](papers-by-year.png)
+
 Papers
 ------
 
 Papers are sorted by publication year, then by month of first submission to arXiv. Entries without an arXiv link appear last within each year.
 
+The pre-2000 papers cover both early forms of knowledge transfer and the ensembles later used as teachers. Schmidhuber trained one network to predict another's internal state. Craven and Shavlik's TREPAN learned a decision tree by querying a trained network, and Domingos trained a single model on examples labeled by an ensemble.
+
 - [Neural Network Ensembles](https://www2.imm.dtu.dk/pubdb/edoc/imm4833.pdf), Lars Kai Hansen, Peter Salamon, 1990
+- [Learning Unambiguous Reduced Sequence Descriptions](https://proceedings.neurips.cc/paper_files/paper/1991/hash/2bb232c0b13c774965ef8558f0fbd615-Abstract.html), Jürgen Schmidhuber, NeurIPS 1991
+- [Using Sampling and Queries to Extract Rules from Trained Neural Networks](https://mlanthology.org/icml/1994/craven1994icml-using/), Mark W. Craven, Jude W. Shavlik, ICML 1994
+- [Learning from Queries for Maximum Information Gain in Imperfectly Learnable Problems](https://proceedings.neurips.cc/paper_files/paper/1994/hash/eeb69a3cb92300456b6a5f4162093851-Abstract.html), Peter Sollich, David Saad, NeurIPS 1994
 - [Neural Network Ensembles, Cross Validation, and Active Learning](https://proceedings.neurips.cc/paper_files/paper/1994/hash/b8c37e33defde51cf91e1e03e51657da-Abstract.html), Anders Krogh, Jesper Vedelsby, NeurIPS 1994
-- [Combining labeled and unlabeled data with co-training](https://www.cs.cmu.edu/~avrim/Papers/cotrain.pdf), A. Blum, T. Mitchell, 1998
+- [Dynamics of On-Line Gradient Descent Learning for Multilayer Neural Networks](https://proceedings.neurips.cc/paper_files/paper/1995/hash/a1519de5b5d44b31a01de013b9b51a80-Abstract.html), David Saad, Sara A. Solla, NeurIPS 1995
+- [Extracting Tree-Structured Representations of Trained Networks](https://proceedings.neurips.cc/paper_files/paper/1995/hash/45f31d16b1058d586fc3be7207b58053-Abstract.html), Mark W. Craven, Jude W. Shavlik, NeurIPS 1995
+- [Improving Committee Diagnosis with Resampling Techniques](https://proceedings.neurips.cc/paper_files/paper/1995/hash/46072631582fc240dd2674a7d063b040-Abstract.html), Bambang Parmanto, Paul W. Munro, Howard R. Doyle, NeurIPS 1995
+- [Experiments with a New Boosting Algorithm](https://cseweb.ucsd.edu/~yfreund/papers/boostingexperiments.pdf), Yoav Freund, Robert E. Schapire, ICML 1996
+- [Learning with Noise and Regularizers in Multilayer Neural Networks](https://proceedings.neurips.cc/paper_files/paper/1996/hash/e1d5be1c7f2f456670de3d53c7b54f4a-Abstract.html), David Saad, Sara A. Solla, NeurIPS 1996
+- [Boosting the Margin: A New Explanation for the Effectiveness of Voting Methods](https://mlanthology.org/icml/1997/schapire1997icml-boosting/), Robert E. Schapire, Yoav Freund, Peter Bartlett, Wee Sun Lee, ICML 1997
+- [Globally Optimal On-line Learning Rules](https://proceedings.neurips.cc/paper_files/paper/1997/hash/e56b06c51e1049195d7b26d043c478a0-Abstract.html), Magnus Rattray, David Saad, NeurIPS 1997
+- [Knowledge Acquisition from Examples via Multiple Models](https://homes.cs.washington.edu/~pedrod/papers/mlc97.pdf), Pedro Domingos, ICML 1997
+- [Dynamics of Supervised Learning with Restricted Training Sets](https://proceedings.neurips.cc/paper_files/paper/1998/file/95d309f0b035d97f69902e7972c2b2e6-Paper.pdf), Anthony C. C. Coolen, David Saad, NeurIPS 1998
+- [Combining Labeled and Unlabeled Data with Co-Training](https://www.cs.cmu.edu/~avrim/Papers/cotrain.pdf), Avrim Blum, Tom Mitchell, COLT 1998
+- [Dynamics of Supervised Learning with Restricted Training Sets and Noisy Teachers](https://proceedings.neurips.cc/paper_files/paper/1999/hash/b59a51a3c0bf9c5228fde841714f523a-Abstract.html), Anthony C. C. Coolen, C. W. H. Mace, NeurIPS 1999
 - [Ensemble Methods in Machine Learning](https://www.cs.princeton.edu/courses/archive/spring10/cos424/papers/Dietterich-2000.pdf), Thomas G. Dietterich, MCS 2000
 - [Model Compression](https://www.cs.cornell.edu/~caruana/compression.kdd06.pdf), Cristian Bucilă, Rich Caruana, Alexandru Niculescu-Mizil, KDD 2006
 - [Learning with Pseudo-Ensembles](https://arxiv.org/abs/1412.4864), Philip Bachman, Ouais Alsharif, Doina Precup, NeurIPS 2014
